@@ -1,17 +1,40 @@
-#---- Gambas files to ignore (v5)
-*.gambas
-.lock
+# Build artifacts
+/nodegui
+/nodegui.exe
+/bin/
+/tmpcheck/
+*.exe
+*.test
+*.out
+
+# Runtime data (generated on first import)
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+data/
+cache/
+Z1DAILY.*
+NODELIST.*
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
 *~
-core
-core.*
-vgcore
-vgcore.*
-.kdbg*
-.*.prof
-.lang/*.pot
-.gambas/*
+.DS_Store
+Thumbs.db
+
+# Legacy Gambas leftovers (if any remain on disk)
+.action/
+.connection/
+.hidden/
+.lang/
+.src/
+.project
 .settings
 .startup
-.list
-.info
-#----
+.directory
+.icon.png
+*.gambas
+.lock
